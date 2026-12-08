@@ -12,6 +12,7 @@
       <category id="2482">Блендеры</category>
       <category id="331" parentId="9" >Раскраски по номерам</category>
       <category id="9257">Супутникові термінали</category>
+      <category id="276503">Чехлы для смартфонов</category>
       </categories>
     <offers>
 <offer id="108359" available="false">   
@@ -2474,6 +2475,36 @@
         <param name="Wi-Fi-маршрутизатор">802.11a/b/g/n/ac/ax (Tri Band - 4 x 4 MIMO)</param>
         <stock_quantity>0</stock_quantity>
         </offer>
+<offer id="00000084612_3" available="true" selling_type="r" group_id="958949">
+<vendorCode>84612</vendorCode>
+<name>Дата кабель Amaya 89CC Type-C to Type-C 60W (1m)</name>
+<url>
+https://itsellopt.ua/products/data-kabel-amaya-89cc-type-c-to-type-c-60w-1m-blue/1183429
+</url>
+<price>173</price>
+<currencyId>UAH</currencyId>
+<categoryId>276503</categoryId>
+<category>Type-C to Type-C</category>
+<vendor>Amaya</vendor>
+<param name="Цвет">Blue</param>
+<param name="Категория">Техничка</param>
+<param name="Тип кабеля/переходника">Дата кабель + зарядка</param>
+<param name="Длина кабеля">"0,3-1,0 м"</param>
+<param name="Выходная мощность">60W</param>
+<param name="Разъемы кабеля/переходника">Type-C - Type-C</param>
+<param name="Сила тока кабеля/переходника">"2,2 - 3А"</param>
+<param name="Оплетка кабеля">TPU</param>
+<param name="Вид разъема кабеля/переходника">Папа-папа</param>
+<picture>
+https://itsellopt.ua/uploads/0/2765/1183429/data-kabel-amaya-89cc-type-c-to-type-c-60w-1m-blue.jpg
+</picture>
+<picture>
+https://itsellopt.ua/uploads/0/2765/1183429/data-kabel-amaya-89cc-type-c-to-type-c-60w-1m-blue_1.jpg
+</picture>
+<description>
+<h2>Купить ОПТ кабель Amaya 89CC Type-C to Type-C 60W</h2> <p>Дата кабель Amaya 89CC Type-C to Type-C 60W (1m) &mdash; практичное решение для B2B-продаж в категории Кабели / Переходники. Такой кабель Amaya подойдет магазинам, которые хотят купить мобильные аксессуары ОПТ, расширить дропшиппинг-ассортимент и работать с актуальными позициями для рынка Украина.</p> <p>Модель выполнена брендом Amaya и относится к направлению Техничка, поэтому хорошо вписывается в ассортимент поставщика мобильных аксессуаров. Кабель оснащен разъемами Type-C to Type-C, что делает его удобным выбором для совместимых устройств с современным интерфейсом подключения. Формат 60W подчеркивает назначение модели для зарядки и передачи данных, а длина 1 м остается универсальной для ежедневного использования и витринного предложения.</p> <p>Технические характеристики этой позиции описывают ее просто и понятно: кабель поддерживает параметры Type-C 5V⎓3A, имеет конфигурацию C to C с мощностью 60W и длину 1 метр. Благодаря этому дата кабель Amaya 89CC Type-C to Type-C 60W (1m) можно добавить в ассортимент как востребованный товар для розничных точек, интернет-магазинов и дропшиппинг-модели.</p> <ul> <li>Бренд: Amaya</li> <li>Тип подключения: Type-C to Type-C</li> <li>Мощность: 60W</li> <li>Длина кабеля: 1 м</li> </ul> <ul> <li>Характеристики Type-C: 5V⎓3A</li> <li>Категория: Кабели / Переходники</li> <li>Направление ассортимента: Мобильные аксессуары, Техничка</li> <li>Формат продаж: ОПТ, дропшиппинг</li> </ul>
+</description>
+</offer>
     </offers>
   </shop>
 </yml_catalog>
