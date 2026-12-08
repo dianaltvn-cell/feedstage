@@ -17,7 +17,7 @@
 <category id="9">Сонцезахисні засоби для обличчя</category>
 </categories>
 <offers>
-<offer id="525" available="true">
+<offer id="0" available="true">
 <url>https://profcosmeticsua.prom.ua/ua/p3014995852-roskoshnyj-pitatelnyj-krem.html</url>
 <price>600</price>
 <currencyId>UAH</currencyId>
@@ -42,7 +42,7 @@
 <param name="Країна реєстрації бренду">Україна</param>
 <quantity>99</quantity>
 </offer>
-<offer id="500" available="true">
+<offer id="0-10" available="true">
 <url>https://profcosmeticsua.prom.ua/ua/p2996177407-roskoshnoe-molochko-dlya.html</url>
 <price>620</price>
 <currencyId>UAH</currencyId>
