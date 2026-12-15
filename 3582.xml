@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-15 09:44">
+  <shop>
+    <name>Test</name>
+    <company>Test company</company>
+    <url>https://test.com.ua/</url>
+    <currencies>
+      <currency id="UAH" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="54">Чохли для смартфонів</category>
+    </categories>
+    <offers>
+      <offer id="934-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>934-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Samsung Galaxy S26 FE — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Samsung Galaxy S26 FE — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy S26 FE</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="935-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>935-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Samsung Galaxy S25 FE — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Samsung Galaxy S25 FE — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy S25 FE</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="936-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>936-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Samsung Galaxy A56 — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Samsung Galaxy A56 — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy A56</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="937-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>937-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Samsung Galaxy A36 — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Samsung Galaxy A36 — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy A36</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="938-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>938-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Apple iPhone 16 — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Apple iPhone 16 — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 16</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="939-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>939-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Apple iPhone 15 Pro — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Apple iPhone 15 Pro — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 15 Pro</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="940-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>940-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Xiaomi Redmi Note 14 — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Xiaomi Redmi Note 14 — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Xiaomi</param>
+        <param name="Сумісна модель">Xiaomi Redmi Note 14</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="941-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>941-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Xiaomi Redmi 14C — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Xiaomi Redmi 14C — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Xiaomi</param>
+        <param name="Сумісна модель">Xiaomi Redmi 14C</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="942-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>942-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Xiaomi POCO X7 Pro — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Xiaomi POCO X7 Pro — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Xiaomi</param>
+        <param name="Сумісна модель">Xiaomi POCO X7 Pro</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+      <offer id="943-sp-M1337" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/b/934sp-4094.jpg</picture>
+        <picture>https://static-photo-products.endorphone.com.ua/side-images/p_b_f_nl/samsung-galaxy-s25-fe/sp/f/934sp-4094.jpg</picture>
+        <vendor>Без бренда</vendor>
+        <vendorCode>943-sp-M1337</vendorCode>
+        <name>Противоударный чехол для Google Pixel 9 — Вовк, що виє</name>
+        <name_ua>Протиударний чохол для Google Pixel 9 — Вовк, що виє</name_ua>
+        <description><![CDATA[Любимый принт всегда под рукой. Силиконовый чехол придаёт смартфону индивидуальность и помогает защитить корпус от царапин и потёртостей, которые появляются при ежедневном использовании.
+
+Хотите, чтобы экран сочетался с чехлом? По вашему запросу отправим изображение с таким же дизайном, которое можно установить в качестве обоев.]]></description>
+        <description_ua><![CDATA[Улюблений принт завжди під рукою. Силіконовий чохол додає смартфону характеру й допомагає захистити корпус від подряпин і потертостей, які з’являються від щоденного користування.
+
+Хочете, щоб екран пасував до чохла? За вашим запитом надішлемо зображення з таким самим дизайном, яке можна встановити як заставку.]]></description_ua>
+        <quantity>1</quantity>
+        <param name="Сумісний бренд">Google</param>
+        <param name="Сумісна модель">Google Pixel 9</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Силикон</param>
+        <param name="Особливості чохла">Противоударный</param>
+        <param name="Колір">С принтом</param>
+        <param name="Стан">Новый</param>
+        <param name="Код моделі">M1337</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
